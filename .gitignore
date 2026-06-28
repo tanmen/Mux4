@@ -1,0 +1,11 @@
+# 変換時に生成されるもの(コミット対象外)
+convert-log.txt
+converted/
+**/converted/
+*.tmp.mp4
+
+# OS / エディタ
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
